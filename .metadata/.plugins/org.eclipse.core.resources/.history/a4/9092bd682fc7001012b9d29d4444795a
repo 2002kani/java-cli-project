@@ -1,0 +1,26 @@
+package main.model;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Ticket {
+	private static int idCounter = 0;
+	private final int id;
+	
+	private String title;
+	private String description;
+	private List<Tag> tags;
+	
+	public Ticket(String title, String description, List<Tag> tags) {
+		idCounter++;
+		this.id = idCounter;
+		
+		this.title = title;
+		this.description = description;
+		this.tags = new ArrayList<>(tags);
+	}
+	
+	public void test() {
+		System.out.println(tags.BUG);
+	}
+}

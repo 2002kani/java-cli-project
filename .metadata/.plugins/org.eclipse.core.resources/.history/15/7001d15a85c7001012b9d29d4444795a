@@ -1,0 +1,21 @@
+package main.model;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class TicketSet {
+	private List<Ticket> tickets;
+	
+	public TicketSet() {
+		tickets = new ArrayList<Ticket>();
+	}
+	
+	public void printAllTickets() {
+		if(tickets.isEmpty()) {
+			System.out.println("There are no Tickets available right now.");
+			return;
+		}
+		
+		
+	}
+}

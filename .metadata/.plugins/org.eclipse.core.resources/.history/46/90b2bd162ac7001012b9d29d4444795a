@@ -1,0 +1,32 @@
+package ticket;
+
+import java.util.Scanner;
+
+public class Menu {
+	private Scanner sc;
+
+	public Menu() {
+		sc = new Scanner(System.in);
+	}
+	
+	public void startCli() {
+		int selection = 0;
+		
+		do {
+			startMenu();
+			System.out.println("Selection: ");
+			selection = sc.nextInt();
+		}while(selection !=4);
+	}
+	
+	public void startMenu(){
+		System.out.println("=== Ticket Tracker CLI ===");
+		System.out.println("");
+        System.out.println("(1) Create Ticket");
+        System.out.println("(2) Show Tickets");
+        System.out.println("(3) Delete Tickets");
+        System.out.println("(4) Exit");
+        System.out.println("");
+        System.out.println("==========================");
+	}
+}

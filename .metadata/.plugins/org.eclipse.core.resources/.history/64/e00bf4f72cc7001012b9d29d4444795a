@@ -1,0 +1,12 @@
+package main.model;
+
+public class Ticket {
+	private static int id;
+	private int myId;
+	
+	private String title;
+	private String description;
+	private List<> tags;
+	private 
+
+}
