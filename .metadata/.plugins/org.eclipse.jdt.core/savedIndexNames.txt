@@ -1,4 +1,0 @@
-INDEX VERSION 1.131+/Users/kanikaradag/ticket-tracker/.metadata/.plugins/org.eclipse.jdt.core
-1865797976.index
-560717835.index
-2197527051.index

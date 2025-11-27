@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
+.metadata/
+bin/
+.settings/
+
+# Java
+*.class
+*.jar
+*.log
+
+# OS
+.DS_Store

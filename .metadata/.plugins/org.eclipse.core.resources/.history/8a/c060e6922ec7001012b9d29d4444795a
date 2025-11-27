@@ -1,5 +1,0 @@
-package main.model.main;
-
-public enum Tag {
-
-}
